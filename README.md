@@ -13,9 +13,9 @@
 
 ## 1. JAR ejecutable
 
-He creado el JAR desde IntelliJ en **Project Structure**, luego seleccione **Artifacts** después seleccionando el icono del más, elegimos la opción de **JAR**, y seleccionamos **From modules with dependencies**.
+He creado el JAR desde IntelliJ en **Project Structure**, luego seleccioné **Artifacts** después seleccionando el icono del más, elegimos la opción de **JAR**, y seleccionamos **From modules with dependencies**.
 
-- He puesto como clase principal **Launcher**, porque si pongo **HelloApplication** sale el error *"JavaFX runtime components are missing"*, porque que hereda de **Application**.
+- He puesto como clase principal **Launcher**, porque si pongo **HelloApplication** sale el error *"JavaFX runtime components are missing"*, porque hereda de **Application**.
 - He marcado *"extract to the target JAR"* para que las librerías de JavaFX vayan dentro del JAR y no haya que instalarlas aparte.
 
 Se abre con:
@@ -41,7 +41,7 @@ Al firmar, dentro del JAR, en la carpeta que se llama **META-INF/**, se crean do
 - **Fichero .SF:** tiene el resumen (hash) de cada archivo del JAR.
 - **Fichero .DSA:** es la firma, es decir, el **.SF** firmado con mi clave privada y mi certificado. Se llama **.DSA** porque la clave es del tipo DSA.
 
-Por último he comprobado que la firma está bien, y sale **jar verified.** Lo he comprabo con el siguiente comando:
+Por último he comprobado que la firma está bien, y sale **jar verified.** Lo he comprobado con el siguiente comando:
 ```
 jarsigner -verify -verbose -certs gymfit.jar
 ```
