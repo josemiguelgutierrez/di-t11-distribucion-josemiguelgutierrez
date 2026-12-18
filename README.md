@@ -8,7 +8,7 @@
 
 | Archivo | Enlace |
 |---|---|
-| Instalador para Windows | (PENDIENTE: enlace de la Release) |
+| Instalador para Windows | [GymFit_Setup.exe]() |
 | JAR firmado | [distribucion/gymfit.jar](distribucion/gymfit.jar) |
 
 ## 1. JAR ejecutable
