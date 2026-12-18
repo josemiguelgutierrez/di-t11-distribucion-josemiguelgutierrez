@@ -1,7 +1,7 @@
 # Distribución de GymFit Manager
 
 **Alumno:** José Miguel Gutiérrez López
-**Usuario de GitHub:** josemiguelgutierrez  
+**Usuario de GitHub:** josemiguelgutierrez
 **Módulo:** Desarrollo de Interfaces · 2.º DAM
 
 ## Descargas
