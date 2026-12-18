@@ -41,3 +41,8 @@ build/
 ### HelpNDoc ###
 *.lck
 *.hnd-journal
+
+### Distribución ###
+out/
+*.jks
+*.keystore
