@@ -1,0 +1,9 @@
+LICENCIA DE USO - GymFit Manager 1.0
+
+Copyright (c) 2026 José Miguel Gutiérrez López
+
+Este programa es para usarlo en los gimnasios de la cadena GymFit.
+Se puede instalar y usar en los ordenadores de recepción.
+No se puede vender ni pasar a otras personas o empresas sin permiso del autor.
+
+El autor no se hace responsable de los fallos o problemas que pueda causar el uso del programa.
