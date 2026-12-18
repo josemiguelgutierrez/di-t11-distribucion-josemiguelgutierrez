@@ -79,11 +79,13 @@ En Linux los programas se instalan con paquetes **.deb**. Como yo tengo Windows,
 
 ## 5. Prueba en un equipo limpio
 
-(PENDIENTE: captura de la instalación)
+He probado el instalador en una máquina virtual con Windows 10, en la que solo he instalado Java 21. He descargado el instalador desde la Release de GitHub.
 
-(PENDIENTE: captura de GymFit funcionando)
+![Instalación](capturas/distribucion/prueba_instalacion.png)
 
-(PENDIENTE: captura de la desinstalación)
+![GymFit funcionando](capturas/distribucion/prueba_ejecucion.png)
+
+![Desinstalación](capturas/distribucion/prueba_desinstalacion.png)
 
 ## Uso de IA
 
