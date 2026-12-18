@@ -1,12 +1,14 @@
 # Distribución de GymFit Manager
 
-**Alumno:** José Miguel Gutiérrez López
+**Alumno:** José Miguel Gutiérrez López  
+**Usuario de GitHub:** josemiguelgutierrez  
+**Módulo:** Desarrollo de Interfaces · 2.º DAM
 
 ## Descargas
 
 | Archivo | Enlace |
 |---|---|
-| Instalador para Windows | (PENDIENTE: enlace de la Release) |
+| Instalador para Windows | [GymFit_Setup.exe](https://github.com/josemiguelgutierrez/di-t11-distribucion-josemiguelgutierrez/releases/download/v1.0/GymFit_Setup.exe) |
 | JAR firmado | [distribucion/gymfit.jar](distribucion/gymfit.jar) |
 
 ## 1. JAR ejecutable
